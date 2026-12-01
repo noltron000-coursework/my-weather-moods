@@ -1,3 +1,5 @@
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
+
 # My Weather Moods
 This app is a userless weather &amp; mood tracker. You can tap into San Francisco's trending mood as it relates to the weather by checking out our submitted data!
 
